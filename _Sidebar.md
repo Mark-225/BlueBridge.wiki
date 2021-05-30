@@ -1,0 +1,14 @@
+<ul>
+  <li>[[Home|Home]]</li>
+  <li>[[Usage|Usage]]
+    <ul>
+      <li>[[Core|Usage-Core]]
+        <ul>
+          <li>[[Config|Usage-Core/Config]]</li
+        </ul>
+      </li>
+      <li>[[WorldGuard|Usage-WorldGuard]]</li>
+      <li>[[GriefPrevention|Usage-GriefPrevention]]</li>
+    </ul>
+  </li>
+</ul>
