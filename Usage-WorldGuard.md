@@ -5,10 +5,11 @@ The WorldGuard Addon (obviously) needs WorldGuard and BlueBridgeCore installed t
 See [[Core/Config|Usage-Core/Config]] for values you can overwrite in this addon's config.
 
 Additional config values:
-Value | Datatype | Description
---- | --- | ---
-defaultExtrude | boolean (true/false) | If true, defaults all regions to 3D mode
-htmlPreset | String | Can contain any html tags and variables to replace with region-specific information like its name, size, owner(s) or even WorldGuard flag values (explained further in the default config's comments).
+Name | Datatype | Description | Default Value
+--- | --- | --- | ---
+markerSetName | String | Sets the name of the markerset this addon will create its regions in. | WorldGuard Regions
+defaultExtrude | boolean (true/false) | If true, defaults all regions to 3D mode | false
+htmlPreset | String | Can contain any html tags and variables to replace with region-specific information like its name, size, owner(s) or even WorldGuard flag values (explained further in the default config's comments). | Way too long for the wiki, see default config.
 
 ## Flags
 Whenever you set a flag for a region, it completely overwrites that setting and ignores the corresponding config entries.
