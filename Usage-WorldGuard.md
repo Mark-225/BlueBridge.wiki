@@ -22,3 +22,4 @@ bluemap-extrude | ALLOW/DENY | If allowed uses a 3D shape instead of a 2D polygo
 bluemap-color | String | Sets the fill color for this region (use a hexadecimal representation with an alpha channel in the format AARRGGBB). | defaultColor
 bluemap-color-outline | String | Sets the outline color for this region (format RRGGBB *without* alpha). | defaultOutlineColor
 bluemap-display | String | Sets the display name of this region, so that ${name} in the htmlPreset is replaced with this flags value instead of the region's ID. | none
+bluemap-min-distance<br>bluemap-max-distance | Double | Sets the min/max distance to the camera for the marker to be visible | minDistance<br>maxDistance
